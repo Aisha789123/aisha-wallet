@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aisha · Wallet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="backdrop"></div>
+
+  <div class="stage">
+    <div class="app">
+      <aside class="glass sidebar">
+        <div class="brand">
+          <span class="brand-mark">aif</span>
+          <div><strong>Aisha</strong><span>Wallet</span></div>
+        </div>
+
+        <nav class="nav">
+          <p>Menu</p>
+          <button class="nav-item" data-page="overview" data-icon="overview">Overview</button>
+          <button class="nav-item" data-page="cards" data-icon="card">Cards</button>
+          <button class="nav-item" data-page="analytics" data-icon="analytics">Analytics</button>
+          <button class="nav-item" data-page="transfer" data-icon="send">Transfers<span class="badge">New</span></button>
+          <button class="nav-item" data-icon="savings">Savings</button>
+          <button class="nav-item" data-icon="settings">Settings</button>
+        </nav>
+
+        <div class="promo">
+          <b>Aisha Premium</b>
+          <p>Metal card, travel insurance and 2.6% on savings.</p>
+          <button>Try 30 days free</button>
+        </div>
+        <p class="credit">Designed by <b>Aisha</b> · @aif</p>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <h1>Good afternoon, Sofia</h1>
+          <label class="glass search"><span data-icon="search"></span>Search payments, people…</label>
+          <button class="glass theme-switch" aria-label="Switch theme"><span class="knob"></span><span data-icon="sun"></span><span data-icon="moon"></span></button>
+          <button class="glass round" aria-label="Notifications"><span data-icon="bell"></span><span class="dot"></span></button>
+          <span class="avatar">SM</span>
+        </header>
+
+        <div class="pages">
+          <section class="page" data-page="overview"></section>
+          <section class="page" data-page="cards"></section>
+          <section class="page" data-page="analytics"></section>
+          <section class="page" data-page="transfer"></section>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/model.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/icons.js"></script>
+  <script>
+    document.querySelectorAll('[data-icon]').forEach(el => el.insertAdjacentHTML('afterbegin', icon(el.dataset.icon)));
+  </script>
+  <script src="js/app.js"></script>
+  <script src="js/tour.js"></script>
+</body>
+</html>
